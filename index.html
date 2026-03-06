@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenGen Biotech | Premium Bamboo Tissue Culture Plants</title>
+  <meta name="description" content="Shop premium tissue culture bamboo plants at GreenGen Biotech. Our cutting-edge tissue culture technology ensures superior quality, disease-free saplings for optimal growth." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== ANNOUNCEMENT BAR ===== -->
+  <div class="announcement-bar" id="announcementBar">
+    <p>🌿 Free Shipping on Orders Above ₹999 &nbsp;|&nbsp; GOI Certified Tissue Culture Plants &nbsp;|&nbsp; 100% Disease-Free Guarantee 🌱</p>
+    <button class="announcement-close" id="closeAnnouncement" aria-label="Close">✕</button>
+  </div>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header" id="mainHeader">
+    <div class="header-inner container">
+      <a class="logo" href="#home" id="logoLink">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">GreenGen <span class="logo-accent">Biotech</span></span>
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="#home" class="nav-link active" id="navHome">Home</a>
+        <div class="nav-dropdown" id="navCollections">
+          <a href="#collections" class="nav-link">Collections ▾</a>
+          <div class="dropdown-menu" id="dropdownMenu">
+            <a href="#bamboo-clumping" class="dropdown-item">Clumping Bamboo</a>
+            <a href="#bamboo-running" class="dropdown-item">Running Bamboo</a>
+            <a href="#bamboo-golden" class="dropdown-item">Golden Bamboo</a>
+            <a href="#bamboo-black" class="dropdown-item">Black Bamboo</a>
+            <a href="#bamboo-lucky" class="dropdown-item">Lucky Bamboo</a>
+            <a href="#agroforestry" class="dropdown-item">Agroforestry</a>
+            <a href="#boosters" class="dropdown-item">Organic Boosters</a>
+          </div>
+        </div>
+        <a href="#about" class="nav-link" id="navAbout">About Us</a>
+        <a href="#blog" class="nav-link" id="navBlog">Blog</a>
+        <a href="#contact" class="nav-link" id="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="icon-btn" id="wishlistBtn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <button class="cart-btn" id="cartBtn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home" class="mobile-nav-link">Home</a>
+    <a href="#collections" class="mobile-nav-link">Collections</a>
+    <a href="#about" class="mobile-nav-link">About Us</a>
+    <a href="#blog" class="mobile-nav-link">Blog</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+  </div>
+
+  <main>
+    <!-- ===== HERO SLIDER ===== -->
+    <section class="hero" id="home">
+      <div class="hero-slider" id="heroSlider">
+
+        <div class="hero-slide active" id="slide1" style="background-image: url('images/bamboo_hero.png');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content container">
+            <span class="hero-badge">🏆 GOI NCS-TCP Certified</span>
+            <h1 class="hero-title">Grow Your Own <span class="hero-accent">Bamboo Oasis</span></h1>
+            <p class="hero-subtitle">Explore Our Diverse Tissue Culture Bamboo Selection — Disease-Free, High-Yield, Sustainably Grown</p>
+            <div class="hero-actions">
+              <a href="#collections" class="btn btn-primary" id="heroShopBtn">Shop Now</a>
+              <a href="#about" class="btn btn-ghost" id="heroLearnBtn">Learn More</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Bamboo Varieties</span></div>
+              <div class="stat"><span class="stat-num">50K+</span><span class="stat-label">Happy Customers</span></div>
+              <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Disease-Free</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide" id="slide2" style="background-image: url('images/bamboo_garden.png');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content container">
+            <span class="hero-badge">🌿 Premium Agroforestry</span>
+            <h1 class="hero-title">Cultivate Your Own <span class="hero-accent">Bamboo Garden</span></h1>
+            <p class="hero-subtitle">Sustainable bamboo agroforestry solutions for homes, farms, and commercial landscapes</p>
+            <div class="hero-actions">
+              <a href="#agroforestry" class="btn btn-primary" id="heroAgroBtn">Explore Varieties</a>
+              <a href="#contact" class="btn btn-ghost" id="heroContactBtn">Get Expert Advice</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide" id="slide3" style="background-image: url('images/bamboo_lab.png');">
+          <div class="hero-overlay"></div>
+          <div class="hero-content container">
+            <span class="hero-badge">🔬 Advanced Tissue Culture</span>
+            <h1 class="hero-title">Science-Backed <span class="hero-accent">Plant Technology</span></h1>
+            <p class="hero-subtitle">Cutting-edge tissue culture ensures every sapling is genetically superior, pest-free and optimized for growth</p>
+            <div class="hero-actions">
+              <a href="#about" class="btn btn-primary" id="heroTechBtn">Our Technology</a>
+              <a href="#collections" class="btn btn-ghost" id="heroBrowseBtn">Browse Plants</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Slider Controls -->
+      <button class="slider-btn prev" id="sliderPrev" aria-label="Previous slide">&#8249;</button>
+      <button class="slider-btn next" id="sliderNext" aria-label="Next slide">&#8250;</button>
+      <div class="slider-dots" id="sliderDots">
+        <button class="dot active" id="dot0" aria-label="Slide 1"></button>
+        <button class="dot" id="dot1" aria-label="Slide 2"></button>
+        <button class="dot" id="dot2" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- ===== TRUST BADGES ===== -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon">🏛️</span>
+          <div>
+            <strong>GOI Certified</strong>
+            <p>NCS-TCP Approved Lab</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🌿</span>
+          <div>
+            <strong>100% Organic</strong>
+            <p>Chemical-Free Growth</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🚚</span>
+          <div>
+            <strong>Pan India Delivery</strong>
+            <p>Safe Packaged Shipping</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🔬</span>
+          <div>
+            <strong>Tissue Culture</strong>
+            <p>Disease-Free Guarantee</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COLLECTIONS ===== -->
+    <section class="collections-section section" id="collections">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Plants</span>
+          <h2 class="section-title">Discover Tissue Culture Bamboo &amp; Thriving Selections</h2>
+          <p class="section-subtitle">Every plant is tissue-cultured in our GOI-certified laboratory for exceptional quality and health</p>
+        </div>
+
+        <div class="collection-grid" id="collectionGrid">
+
+          <div class="collection-card" id="cardClumping">
+            <div class="card-img-wrap">
+              <img src="images/bamboo_collection.png" alt="Clumping Bamboo Plants" class="card-img" loading="lazy" />
+              <div class="card-badge">Bestseller</div>
+              <div class="card-overlay">
+                <a href="#bamboo-clumping" class="btn btn-sm btn-white">View Collection</a>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Clumping Bamboo</h3>
+              <p class="card-desc">Non-invasive clumping bamboo — perfect for privacy screens, ornamental gardens and compact spaces.</p>
+              <div class="card-footer">
+                <span class="card-price">From ₹299</span>
+                <a href="#" class="card-link" id="linkClumping">Shop Now →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="collection-card" id="cardRunning">
+            <div class="card-img-wrap">
+              <img src="images/bamboo_plants_closeup.png" alt="Running Bamboo Plants" class="card-img" loading="lazy" />
+              <div class="card-overlay">
+                <a href="#bamboo-running" class="btn btn-sm btn-white">View Collection</a>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Running Bamboo</h3>
+              <p class="card-desc">Fast-spreading running bamboo varieties ideal for large-scale plantations, windbreaks and reforestation.</p>
+              <div class="card-footer">
+                <span class="card-price">From ₹249</span>
+                <a href="#" class="card-link" id="linkRunning">Shop Now →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="collection-card" id="cardGolden">
+            <div class="card-img-wrap">
+              <img src="images/bamboo_products.png" alt="Golden Bamboo Plants" class="card-img" loading="lazy" />
+              <div class="card-badge">New Arrival</div>
+              <div class="card-overlay">
+                <a href="#bamboo-golden" class="btn btn-sm btn-white">View Collection</a>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Golden Bamboo</h3>
+              <p class="card-desc">Brilliant yellow-gold canes with striking beauty — an ornamental favorite for luxury gardens and estates.</p>
+              <div class="card-footer">
+                <span class="card-price">From ₹399</span>
+                <a href="#" class="card-link" id="linkGolden">Shop Now →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="collection-card" id="cardBlack">
+            <div class="card-img-wrap">
+              <img src="images/bamboo_hero.png" alt="Black Bamboo Plants" class="card-img" loading="lazy" />
+              <div class="card-overlay">
+                <a href="#bamboo-black" class="btn btn-sm btn-white">View Collection</a>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Black Bamboo</h3>
+              <p class="card-desc">Exotic jet-black canes that turn dramatic with age — a breathtaking statement plant for modern landscapes.</p>
+              <div class="card-footer">
+                <span class="card-price">From ₹449</span>
+                <a href="#" class="card-link" id="linkBlack">Shop Now →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="collection-card" id="cardLucky">
+            <div class="card-img-wrap">
+              <img src="images/bamboo_garden.png" alt="Lucky Bamboo Plants" class="card-img" loading="lazy" />
+              <div class="card-overlay">
+                <a href="#bamboo-lucky" class="btn btn-sm btn-white">View Collection</a>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Lucky Bamboo</h3>
+              <p class="card-desc">The symbol of prosperity and good luck — beautiful, low-maintenance indoor bamboo for home and office.</p>
+              <div class="card-footer">
+                <span class="card-price">From ₹149</span>
+                <a href="#" class="card-link" id="linkLucky">Shop Now →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="collection-card" id="cardAgroforestry">
+            <div class="card-img-wrap">
+              <img src="images/bamboo_lab.png" alt="Agroforestry Bamboo Plants" class="card-img" loading="lazy" />
+              <div class="card-badge">Eco Choice</div>
+              <div class="card-overlay">
+                <a href="#agroforestry" class="btn btn-sm btn-white">View Collection</a>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Agroforestry Bamboo</h3>
+              <p class="card-desc">Promote sustainability and biodiversity. From Moso bamboo to Dendrocalamus — bulk agroforestry solutions.</p>
+              <div class="card-footer">
+                <span class="card-price">From ₹199</span>
+                <a href="#" class="card-link" id="linkAgroforestry">Shop Now →</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="view-all-wrap">
+          <a href="#" class="btn btn-outline" id="viewAllCollections">View All Collections</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED SLIDER ===== -->
+    <section class="featured-section section" id="featured">
+      <div class="featured-bg" style="background-image: url('images/bamboo_garden.png');"></div>
+      <div class="featured-bg-overlay"></div>
+      <div class="container featured-inner">
+        <div class="featured-text">
+          <span class="section-tag light">Featured Collection</span>
+          <h2 class="section-title light">Explore Our Premium Moso Bamboo Collection</h2>
+          <p class="featured-desc">Transform your landscape with the world's largest bamboo species. Moso Bamboo (Phyllostachys edulis) grows up to 30m tall and is the #1 choice for commercial bamboo farming, carbon credits, and large estate screening.</p>
+          <ul class="featured-list">
+            <li>✅ Tissue Culture guaranteed disease-free</li>
+            <li>✅ 4× faster establishment than seed-grown</li>
+            <li>✅ Carbon-sequestering eco-powerhouse</li>
+            <li>✅ Commercial bulk orders available</li>
+          </ul>
+          <div class="featured-actions">
+            <a href="#" class="btn btn-primary" id="featuredShopBtn">Shop Moso Bamboo</a>
+            <a href="#contact" class="btn btn-ghost-light" id="featuredContactBtn">Bulk Enquiry</a>
+          </div>
+        </div>
+        <div class="featured-image-wrap">
+          <img src="images/bamboo_plants_closeup.png" alt="Moso Bamboo tissue culture plants" class="featured-img" id="featuredImg" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCT HIGHLIGHTS ===== -->
+    <section class="highlights-section section" id="highlights">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Top Picks</span>
+          <h2 class="section-title">Our Most Loved Bamboo Varieties</h2>
+        </div>
+
+        <div class="highlights-slider" id="highlightsSlider">
+
+          <div class="hl-card" id="hlCard1">
+            <div class="hl-img-wrap">
+              <img src="images/bamboo_collection.png" alt="Clumping Bamboo Sapling" class="hl-img" loading="lazy" />
+            </div>
+            <div class="hl-body">
+              <span class="hl-tag">Tissue Culture</span>
+              <h3 class="hl-title">Bambusa vulgaris — Common Bamboo Sapling</h3>
+              <p class="hl-desc">Grow your own lush bamboo grove with our premium Bambusa vulgaris Tissue Culture Plants. Experience the tropical elegance of homegrown common bamboo!</p>
+              <a href="#" class="btn btn-primary btn-sm" id="hlBtn1">Shop Now</a>
+            </div>
+          </div>
+
+          <div class="hl-card" id="hlCard2">
+            <div class="hl-img-wrap">
+              <img src="images/bamboo_hero.png" alt="Golden Bamboo Sapling" class="hl-img" loading="lazy" />
+            </div>
+            <div class="hl-body">
+              <span class="hl-tag">Premium</span>
+              <h3 class="hl-title">Phyllostachys aurea — Golden Bamboo Sapling</h3>
+              <p class="hl-desc">Elevate your garden with our premium Golden Bamboo Tissue Culture Plants. Experience the brilliant golden canes of homegrown Phyllostachys aurea!</p>
+              <a href="#" class="btn btn-primary btn-sm" id="hlBtn2">Shop Now</a>
+            </div>
+          </div>
+
+          <div class="hl-card" id="hlCard3">
+            <div class="hl-img-wrap">
+              <img src="images/bamboo_products.png" alt="Black Bamboo Sapling" class="hl-img" loading="lazy" />
+            </div>
+            <div class="hl-body">
+              <span class="hl-tag">Exotic</span>
+              <h3 class="hl-title">Phyllostachys nigra — Black Bamboo Sapling</h3>
+              <p class="hl-desc">Add drama to your garden with premium Black Bamboo Tissue Culture Saplings. Experience the striking dark culms of homegrown Phyllostachys nigra!</p>
+              <a href="#" class="btn btn-primary btn-sm" id="hlBtn3">Shop Now</a>
+            </div>
+          </div>
+
+          <div class="hl-card" id="hlCard4">
+            <div class="hl-img-wrap">
+              <img src="images/bamboo_garden.png" alt="Dendrocalamus Bamboo" class="hl-img" loading="lazy" />
+            </div>
+            <div class="hl-body">
+              <span class="hl-tag">Commercial</span>
+              <h3 class="hl-title">Dendrocalamus strictus — Calcutta Bamboo</h3>
+              <p class="hl-desc">Grow robust Calcutta Bamboo with our tissue culture saplings. Ideal for furniture, construction and large-scale agroforestry programs!</p>
+              <a href="#" class="btn btn-primary btn-sm" id="hlBtn4">Shop Now</a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="hl-nav">
+          <button class="hl-prev" id="hlPrev" aria-label="Previous">&#8249;</button>
+          <button class="hl-next" id="hlNext" aria-label="Next">&#8250;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATION BANNER ===== -->
+    <section class="cert-section section">
+      <div class="container cert-inner">
+        <div class="cert-content">
+          <h2 class="cert-title">Recognition by National Certification System for Tissue Culture Raised Plants</h2>
+          <p class="cert-desc">This recognition certificate has been issued by the <strong>National Certification System for Tissue Culture Raised Plants</strong>, under the Department of Biotechnology, Ministry of Science and Technology, Government of India. The certification is awarded by the NCS-TCP Management Cell at NIPGR, New Delhi. It signifies our compliance with national standards for tissue culture raised plants, ensuring quality and authenticity.</p>
+          <a href="#" class="btn btn-primary" id="certViewBtn">View Our Accreditation</a>
+        </div>
+        <div class="cert-seal" id="certSeal">
+          <div class="seal-ring">
+            <div class="seal-inner">
+              <span class="seal-icon">🏛️</span>
+              <span class="seal-text">GOI</span>
+              <span class="seal-sub">NCS-TCP</span>
+              <span class="seal-sub">Certified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about-section section" id="about">
+      <div class="container about-inner">
+        <div class="about-images" id="aboutImages">
+          <img src="images/bamboo_lab.png" alt="GreenGen Biotech laboratory" class="about-img-main" id="aboutImgMain" />
+          <img src="images/bamboo_collection.png" alt="Bamboo collection at nursery" class="about-img-secondary" id="aboutImgSecondary" />
+          <div class="about-years-badge">
+            <span class="years-num">10+</span>
+            <span class="years-text">Years of Excellence</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-tag">About GreenGen Biotech</span>
+          <h2 class="section-title">Pioneers in Bamboo Tissue Culture Technology</h2>
+          <p>At GreenGen Biotech, we combine cutting-edge biotechnology with a deep passion for sustainable agriculture. Founded by a team of agricultural scientists and botanists, our state-of-the-art tissue culture laboratory produces the highest quality bamboo saplings in India.</p>
+          <p>Our plants are cultivated under stringent quality controls, certified by the Government of India's NCS-TCP program, and shipped with care across India. We serve home gardeners, commercial farmers, agroforestry enterprises, and landscaping professionals.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="feature-icon">🔬</span>
+              <div>
+                <strong>Advanced Tissue Culture</strong>
+                <p>State-of-the-art laboratory technology ensuring genetically pure, disease-free plants</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">🌿</span>
+              <div>
+                <strong>Eco-Sustainable Practices</strong>
+                <p>100% organic, chemical-free cultivation methods protecting the environment</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">📦</span>
+              <div>
+                <strong>Safe Pan India Shipping</strong>
+                <p>Carefully packaged saplings delivered live and healthy across all Indian states</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary" id="aboutContactBtn">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section class="why-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Why Choose Us</span>
+          <h2 class="section-title">The GreenGen Biotech Advantage</h2>
+          <p class="section-subtitle">We don't just sell plants — we deliver growing confidence backed by science</p>
+        </div>
+        <div class="why-grid" id="whyGrid">
+          <div class="why-card" id="whyCard1">
+            <div class="why-img-wrap">
+              <img src="images/bamboo_hero.png" alt="Premium Bamboo Quality" class="why-img" loading="lazy" />
+            </div>
+            <div class="why-icon">🌱</div>
+            <h3>Superior Genetics</h3>
+            <p>Our tissue culture process selects and propagates only the finest genetic specimens for optimal yield and health</p>
+          </div>
+          <div class="why-card" id="whyCard2">
+            <div class="why-img-wrap">
+              <img src="images/bamboo_plants_closeup.png" alt="Disease Free Bamboo" class="why-img" loading="lazy" />
+            </div>
+            <div class="why-icon">🛡️</div>
+            <h3>100% Disease-Free</h3>
+            <p>Laboratory-controlled sterile environment guarantees every plant is completely free from pests, pathogens and viruses</p>
+          </div>
+          <div class="why-card" id="whyCard3">
+            <div class="why-img-wrap">
+              <img src="images/bamboo_collection.png" alt="Fast Growing Bamboo" class="why-img" loading="lazy" />
+            </div>
+            <div class="why-icon">⚡</div>
+            <h3>Faster Establishment</h3>
+            <p>Tissue culture plants establish 4× faster than conventional seedlings with dramatically higher survival rates</p>
+          </div>
+          <div class="why-card" id="whyCard4">
+            <div class="why-img-wrap">
+              <img src="images/bamboo_products.png" alt="Expert Support" class="why-img" loading="lazy" />
+            </div>
+            <div class="why-icon">👨‍🌾</div>
+            <h3>Expert Agri-Support</h3>
+            <p>Our team of agricultural scientists provides free growing guidance from planting to harvest</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testi-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">What Our Customers Say</h2>
+        </div>
+        <div class="testi-grid" id="testiGrid">
+          <div class="testi-card" id="testiCard1">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"Ordered 50 Moso bamboo tissue culture plants for my farm. They arrived perfectly packed and all 50 survived! Now growing beautifully 6 months later. Highly recommend GreenGen Biotech."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">RK</div>
+              <div>
+                <strong>Rajesh Kumar</strong>
+                <span>Commercial Farmer, Madhya Pradesh</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card" id="testiCard2">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"The lucky bamboo plants look absolutely stunning in my living room. Customer service was exceptional and shipping was very fast. Will definitely order again!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">PS</div>
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>Home Gardener, Pune</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card" id="testiCard3">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"As a landscape architect, I rely on GreenGen Biotech for all my bamboo requirements. The quality is consistently excellent and the GOI certification gives my clients total confidence."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">AM</div>
+              <div>
+                <strong>Arjun Mehta</strong>
+                <span>Landscape Architect, Bangalore</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BLOG ===== -->
+    <section class="blog-section section" id="blog">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Blog</span>
+          <h2 class="section-title">Tips, Guides &amp; Bamboo Insights</h2>
+        </div>
+        <div class="blog-grid" id="blogGrid">
+
+          <article class="blog-card" id="blogCard1">
+            <div class="blog-img-wrap">
+              <img src="images/bamboo_garden.png" alt="How to grow Moso bamboo" class="blog-img" loading="lazy" />
+              <span class="blog-category">Growing Guide</span>
+            </div>
+            <div class="blog-body">
+              <span class="blog-date">March 1, 2026</span>
+              <h3 class="blog-title">How to Grow Moso Bamboo Tissue Culture Saplings — A Complete Guide</h3>
+              <p class="blog-excerpt">Discover everything you need to know about growing Moso bamboo from tissue culture saplings. Learn about soil preparation, watering, and ideal growing conditions...</p>
+              <a href="#" class="blog-read-more" id="blogLink1">Read More →</a>
+            </div>
+          </article>
+
+          <article class="blog-card" id="blogCard2">
+            <div class="blog-img-wrap">
+              <img src="images/bamboo_lab.png" alt="Tissue culture bamboo benefits" class="blog-img" loading="lazy" />
+              <span class="blog-category">Technology</span>
+            </div>
+            <div class="blog-body">
+              <span class="blog-date">February 20, 2026</span>
+              <h3 class="blog-title">Why Tissue Culture Bamboo Plants Are Superior to Traditionally Grown Bamboo</h3>
+              <p class="blog-excerpt">Tissue culture technology revolutionizes bamboo farming. Learn about the scientific advantages — disease-free genetics, faster growth, and higher survival rates...</p>
+              <a href="#" class="blog-read-more" id="blogLink2">Read More →</a>
+            </div>
+          </article>
+
+          <article class="blog-card" id="blogCard3">
+            <div class="blog-img-wrap">
+              <img src="images/bamboo_hero.png" alt="Bamboo for carbon credits" class="blog-img" loading="lazy" />
+              <span class="blog-category">Sustainability</span>
+            </div>
+            <div class="blog-body">
+              <span class="blog-date">February 10, 2026</span>
+              <h3 class="blog-title">Bamboo Farming for Carbon Credits — A Profitable Green Investment</h3>
+              <p class="blog-excerpt">Bamboo is one of the fastest carbon-sequestering plants on earth. Discover how planting bamboo can earn you carbon credits while building a sustainable business...</p>
+              <a href="#" class="blog-read-more" id="blogLink3">Read More →</a>
+            </div>
+          </article>
+
+        </div>
+        <div class="view-all-wrap">
+          <a href="#" class="btn btn-outline" id="viewAllBlogsBtn">View All Posts</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter-section">
+      <div class="newsletter-bg" style="background-image: url('images/bamboo_plants_closeup.png');"></div>
+      <div class="newsletter-overlay"></div>
+      <div class="container newsletter-inner">
+        <h2 class="newsletter-title">Stay Connected with GreenGen Biotech</h2>
+        <p class="newsletter-desc">Subscribe for growing tips, new arrivals, exclusive offers and seasonal discounts on premium bamboo plants</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" class="newsletter-input" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-primary" id="newsletterSubmit">Subscribe</button>
+        </form>
+        <p class="newsletter-note">🔒 No spam. Unsubscribe anytime.</p>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact-section section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact GreenGen Biotech</h2>
+          <p class="section-subtitle">Have a question? We're here to help! Reach out to our plant experts.</p>
+        </div>
+        <div class="contact-grid" id="contactGrid">
+          <div class="contact-info" id="contactInfo">
+            <h3>Our Locations</h3>
+            <div class="contact-item" id="contactOffice">
+              <span class="contact-icon">🏡</span>
+              <div>
+                <strong>Pritam Bhat</strong>
+                <p>Sai nagar, Hubli, Karnataka, India</p>
+              </div>
+            </div>
+            <div class="contact-item" id="contactPhone">
+              <span class="contact-icon">📞</span>
+              <div>
+                <strong>Phone</strong>
+                <p><a href="tel:+917593292815">+91-759-329-2815</a></p>
+                <p><a href="tel:+919425436112">+91-942-543-6112</a></p>
+              </div>
+            </div>
+            <div class="contact-item" id="contactEmail">
+              <span class="contact-icon">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:info@greengen-biotech.com">info@greengen-biotech.com</a></p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <h3>Send Us a Message</h3>
+            <div class="form-group">
+              <label for="contactName">Full Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="contactFormEmail">Email Address</label>
+              <input type="email" id="contactFormEmail" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contactPhone">Phone Number</label>
+              <input type="tel" id="contactPhone" name="phone" placeholder="+91 XXXXX XXXXX" />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" placeholder="Tell us about your requirements, bulk order enquiry, or any question..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="contactSubmitBtn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <div class="footer-bg-img" style="background-image: url('images/bamboo_hero.png');"></div>
+      <div class="footer-bg-overlay"></div>
+    </div>
+    <div class="footer-main">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="#home">
+            <span class="logo-icon">🌿</span>
+            <span class="logo-text">GreenGen <span class="logo-accent">Biotech</span></span>
+          </a>
+          <p class="footer-tagline">Pioneering tissue culture bamboo solutions for a greener, sustainable India. GOI NCS-TCP certified laboratory.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" id="socialFacebook" aria-label="Facebook">f</a>
+            <a href="#" class="social-btn" id="socialInstagram" aria-label="Instagram">in</a>
+            <a href="#" class="social-btn" id="socialTwitter" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-btn" id="socialYoutube" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <a href="#">Clumping Bamboo</a>
+          <a href="#">Running Bamboo</a>
+          <a href="#">Golden Bamboo</a>
+          <a href="#">Black Bamboo</a>
+          <a href="#">Lucky Bamboo</a>
+          <a href="#">Agroforestry Plants</a>
+          <a href="#">Organic Boosters</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Certifications</a>
+          <a href="#">Bulk Orders</a>
+          <a href="#">FAQs</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>Pritam Bhat, Sai nagar, Hubli, Karnataka, India</p>
+          <p><a href="tel:+917593292815">+91-759-329-2815</a></p>
+          <p><a href="mailto:info@greengen-biotech.com">info@greengen-biotech.com</a></p>
+          <div class="footer-cert-badge">
+            <span>🏛️ GOI NCS-TCP Certified</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 GreenGen Biotech. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- Cart Toast -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✅</span>
+    <span class="toast-msg" id="toastMsg">Item added to cart!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
